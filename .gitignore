@@ -1,0 +1,21 @@
+# Local environment and build output
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+detect_person
+
+# Secrets and device identity
+ntfy_topic.txt
+device_id.txt
+.env
+
+# Camera footage and pictures of the home
+alerts/
+gate_closed/
+*.jpg
+*.jpeg
+*.png
+*.mpg
+*.ts
+*.mp4
